@@ -1,27 +1,10 @@
 {
   "schemaVersion": 1,
-  "id": "myclient",
-  "version": "${version}",
-  "name": "Aurix Client",
-  "description": "Aurix Client - lekki klient z modulami HUD.",
-  "authors": [
-    "Ty"
-  ],
-  "license": "MIT",
-  "icon": "assets/myclient/icon.png",
-  "environment": "client",
-  "entrypoints": {
-    "client": [
-      "com.example.myclient.MyClient"
-    ]
-  },
-  "depends": {
-    "fabricloader": ">=0.16.14",
-    "minecraft": "~1.21.6",
-    "java": ">=21",
-    "fabric-api": "*"
-  },
-  "mixins": [
-    "myclient.mixins.json"
-  ]
+  "id": "lapacze",
+  "version": "3.2.0",
+  "name": "Karty Graczy",
+  "description": "Znajduj graczy i zbieraj ich karty.",
+  "environment": "*",
+  "entrypoints": { "main": ["pl.lapacze.Karty"], "client": ["pl.lapacze.client.KartyClient"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*", "java": ">=21" }
 }
